@@ -1,16 +1,74 @@
-# company_products
+# Company Products Showcase - تطبيق استعراض منتجات الشركة 📱
 
-A new Flutter project.
+تطبيق **Flutter** احترافي تم تطويره كنموذج عرض (Showcase App) لشركة **LT**، يهدف إلى استعراض قائمة منتجات الشركة من الهواتف الذكية والأجهزة التقنية بطريقة عصرية وتفاعلية. يركز المشروع على إبراز تفاصيل المنتجات ومواصفاتها الفنية بأسلوب يسهل على العميل اتخاذ قرار الشراء.
 
-## Getting Started
+## 🎯 الهدف من المشروع
 
-This project is a starting point for a Flutter application.
+تقديم تجربة تسوق رقمية تركز على "العرض المرئي" للمنتجات، حيث يعمل التطبيق ككتالوج (Catalog) ذكي وسريع يتيح للمستخدمين استكشاف أحدث إصدارات شركة LT ومقارنة مواصفاتها في بيئة مستخدم سلسة.
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ المميزات الرئيسية (Core Features)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 1. عرض المنتجات (Product Catalog)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **قائمة المنتجات:** عرض الهواتف الذكية في شبكة (Grid) أو قائمة (List) مع صور عالية الجودة.
+* **التصنيف:** تنظيم المنتجات بناءً على الفئة أو السلسلة البرمجية الخاصة بشركة LT.
+
+### 2. تفاصيل المنتج (Product Details)
+
+* **المواصفات الفنية:** عرض مفصل لمواصفات كل جهاز (المعالج، الذاكرة، الكاميرا، البطارية).
+* **معرض الصور:** إمكانية التنقل بين صور المنتج المختلفة لاستعراض التصميم من عدة زوايا.
+* **حالة التوفر:** إظهار ما إذا كان المنتج متوفراً في المخزون أو قادم قريباً.
+
+### 3. تجربة المستخدم (UI/UX)
+
+* **تصميم متجاوب:** واجهة مستخدم محسنة لتعمل بامتياز على جميع أحجام شاشات الجوال.
+* **التنقل السلس:** استخدام انتقالات (Hero Animations) جذابة عند التنقل من قائمة المنتجات إلى صفحة التفاصيل.
+
+## 🛠 البنية التقنية (Technical Stack)
+
+* **Flutter & Dart:** الإطار البرمجي الأساسي لضمان أداء Native عالٍ.
+* **State Management:** إدارة حالة عرض البيانات لضمان سرعة التنقل والتحميل.
+* **JSON/Local Data:** إدارة بيانات المنتجات وهيكلتها برمجياً لسهولة التحديث والإضافة.
+* **Custom UI Components:** بناء عناصر واجهة مخصصة تتناسب مع الهوية البصرية لشركة LT.
+
+## 📂 هيكلية المشروع (Project Organization)
+
+```text
+lib/
+├── models/        # نماذج بيانات المنتج (Product Model)
+├── screens/       # شاشة العرض الرئيسية وشاشة تفاصيل المنتج
+├── widgets/       # مكونات الواجهة (Product Cards, Specs Tables)
+├── constants/     # الثوابت، ألوان هوية الشركة، والخطوط
+└── assets/        # صور المنتجات والأيقونات الخاصة بالشركة
+
+```
+
+## 🚀 كيفية التشغيل (Installation & Setup)
+
+1. **استنساخ المستودع:**
+```bash
+git clone https://github.com/salem-baqatyan/company_products.git
+
+```
+
+
+2. **تحميل المكتبات:**
+```bash
+flutter pub get
+
+```
+
+
+3. **تشغيل التطبيق:**
+```bash
+flutter run
+
+```
+
+
+
+## 📝 التحديثات المستقبلية (Roadmap)
+
+* إضافة خاصية "المقارنة" بين جهازين جنباً إلى جنب.
+* ربط التطبيق بلوحة تحكم (Admin Panel) لتحديث الأسعار والمنتجات فورياً.
+* نظام "المفضلة" لحفظ الأجهزة التي نالت إعجاب المستخدم.
